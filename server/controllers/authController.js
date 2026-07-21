@@ -1,7 +1,7 @@
 const bcrypt = require('bcrypt');
 const jwt = require('jsonwebtoken');
 // Import our active pool instance from server.js (we need to export it there in the next step)
-const { pool } = require('../server'); 
+const pool = require('../db');
 
 const JWT_SECRET = process.env.JWT_SECRET || 'super_secret_key_for_arachne_2026';
 
